@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<rect width="64" height="64" rx="14" fill="#fff"/>
+<path d="M22 4v10M32 4v10M42 4v10M22 50v10M32 50v10M42 50v10M4 22h10M4 32h10M4 42h10M50 22h10M50 32h10M50 42h10" stroke="#17191d" stroke-width="4" stroke-linecap="round"/>
+<rect x="11" y="11" width="42" height="42" rx="9" fill="#17191d" stroke="#fff" stroke-width="1.5"/>
+<text x="32" y="40" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="21" fill="#fff">SM</text>
+</svg>
