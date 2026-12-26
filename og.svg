@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#07080d"/>
+  <g opacity="0.35" stroke="#7ee7ff" fill="none" stroke-width="1.2">
+    <path d="M40 90 H320 V210 H520"/>
+    <path d="M1160 140 H900 V320 H700"/>
+    <path d="M80 520 H360 V400 H560"/>
+  </g>
+  <text x="80" y="180" fill="#7ee7ff" font-family="Segoe UI, sans-serif" font-size="22" letter-spacing="6">ELECTRONICS AND COMMUNICATION ENGINEERING</text>
+  <text x="80" y="290" fill="#edf2fb" font-family="Segoe UI, sans-serif" font-size="72" font-weight="600">Santhosh M</text>
+  <text x="80" y="380" fill="#edf2fb" font-family="Segoe UI, sans-serif" font-size="48">Engineering Ideas Into Reality.</text>
+  <text x="80" y="470" fill="#9aa6bd" font-family="Segoe UI, sans-serif" font-size="28">Coimbatore Institute of Technology</text>
+</svg>
